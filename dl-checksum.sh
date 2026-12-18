@@ -36,13 +36,16 @@ dlver () {
     curl -fsSL --proto '=https' --tlsv1.2 -o "${lsums}" "${rsums}"
     printf "  # %s\n" "$rsums"
     printf "  '%s':\n" "$ver"
-    dl $lsums $ver darwin amd64
-    dl $lsums $ver darwin arm64
-    dl $lsums $ver linux amd64
-    dl $lsums $ver linux arm64
-    dl $lsums $ver linux ppc64le
-    dl $lsums $ver linux s390x
-    dl $lsums $ver windows amd64 exe.gz
+    dl "$lsums" "$ver" darwin amd64
+    dl "$lsums" "$ver" darwin arm64
+    dl "$lsums" "$ver" linux amd64
+    dl "$lsums" "$ver" linux arm64
+    dl "$lsums" "$ver" linux ppc64le
+    dl "$lsums" "$ver" linux s390x
+    dl "$lsums" "$ver" windows amd64 exe.gz
 }
 
-dlver ${1:-4.1.7}
+for v in "${@:-4.1.8}"
+do
+    dlver "$v"
+done
