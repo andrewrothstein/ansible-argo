@@ -1,6 +1,6 @@
 ---
 # defaults file for argo
-argo_ver: 4.1.7
+argo_ver: 4.1.8
 argo_mirror: https://github.com/argoproj/argo-workflows/releases/download
 argo_arch_map:
   aarch64: arm64
@@ -1434,3 +1434,19 @@ argo_checksums:
     linux-s390x: sha256:8b792200a116c91d6b661cf5684a07e65c59650318cf6ae72ab6954d3eadff34
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-windows-amd64.exe.gz
     windows-amd64: sha256:a1efa78043848b232f43960efb0e24cb816696e08bd58b2989c0480e01bf9d59
+  # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-workflows-cli-checksums.txt
+  '4.1.8':
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-darwin-amd64.gz
+    darwin-amd64: sha256:b01d383c087f1dc0758b28593aa5a4d39235128a1923b9302fedb582b9ca6a5e
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-darwin-arm64.gz
+    darwin-arm64: sha256:5f6ac6552ef238871184bb89539c97eeb438ce368a050405855246b60d04ac14
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-linux-amd64.gz
+    linux-amd64: sha256:a7932add1d2b5b6f709fb0ac295a9759aab801efe4222ff3cfe53ffbaee7e28e
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-linux-arm64.gz
+    linux-arm64: sha256:90a2a80bb11613577e2a992b0f819de88646549d26ef6f8fffa0f72f64b1cf26
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-linux-ppc64le.gz
+    linux-ppc64le: sha256:e091126e4d238eaddba1e34c43c12fcc8909d37eab07d65c5b66efaffaa47b05
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-linux-s390x.gz
+    linux-s390x: sha256:89cfdb596ca825b0b43e4266e22fcb6722720324c6037efdd3cab1b84e4c9057
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-windows-amd64.exe.gz
+    windows-amd64: sha256:1efdbf9be1eb546da79606c47aeb7e5a44d2a3e904d35db9fb6df40de045aeca
