@@ -5,6 +5,9 @@ argo_mirror: https://github.com/argoproj/argo-workflows/releases/download
 argo_arch_map:
   aarch64: arm64
   arm64: arm64
+  ppc64le: ppc64le
+  riscv64: riscv64
+  s390x: s390x
   x86_64: amd64
 argo_install_dir: /usr/local/bin
 argo_checksums:
@@ -712,6 +715,8 @@ argo_checksums:
     linux-ppc64le: sha256:a8866a0524af21947361a8ca99beec1c81ebfe6fb99ceadbc2a48907a9900191
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.0/argo-linux-s390x.gz
     linux-s390x: sha256:6b089761ed428b998a14841d8b90e84012ead1d6a9e67338ab0fd92f85ba372c
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.0/argo-linux-riscv64.gz
+    linux-riscv64: sha256:afa25d0ebf22d3314bb104713e84724e87b7ad466de2ed0d7d2687de5fdaccc4
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.0/argo-windows-amd64.exe.gz
     windows-amd64: sha256:e3b90d0b3490579dbe9d49ea2d737a9c2c322d7d844917a69d30cfcb017c020c
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.2/argo-workflows-cli-checksums.txt
@@ -728,6 +733,8 @@ argo_checksums:
     linux-ppc64le: sha256:103ff3ce39a21e6315cb634dbe83428747d7904096183988938dfc3aa9262c0d
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.2/argo-linux-s390x.gz
     linux-s390x: sha256:c2c50e84ea59977854cafe7563f9e905fd78662afc821df12d1a50da75c7ccd3
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.2/argo-linux-riscv64.gz
+    linux-riscv64: sha256:0d4d0100e6ad170eedf5bf8547c7057361a7619d2d0ac25e2c39fd6f9f4f0168
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.2/argo-windows-amd64.exe.gz
     windows-amd64: sha256:616d115f5ed2f5024207b1efa350513adf128dacf5f7d4d16a06eda4a4c5bba8
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.3/argo-workflows-cli-checksums.txt
@@ -744,6 +751,8 @@ argo_checksums:
     linux-ppc64le: sha256:00a813593b4844edf44d89dfd514c1970265c94066a5621d57a23968e1edc7e2
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.3/argo-linux-s390x.gz
     linux-s390x: sha256:a5d66c130af11bbff4d04b01c373935109fcd7921a6fdeb1c77effc615294bb5
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.3/argo-linux-riscv64.gz
+    linux-riscv64: sha256:c6e319d38654228fb58f7aeb9be9e2d550ede9552befd2753e6eec330dc788f6
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.3/argo-windows-amd64.exe.gz
     windows-amd64: sha256:46d9b33956f11b2e418af7beedf04749d49ac695f866f8a56c7643b985881622
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.4/argo-workflows-cli-checksums.txt
@@ -760,6 +769,8 @@ argo_checksums:
     linux-ppc64le: sha256:45462ec0d6dc37e5cb179c2005728ab1d7c3fa1c9e02b79333691e3365827100
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.4/argo-linux-s390x.gz
     linux-s390x: sha256:3291514b3a0fa9a190f36a9f93117f67a8547dd20024e9d4e8528dcd881f060f
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.4/argo-linux-riscv64.gz
+    linux-riscv64: sha256:7806f979565a8234c15872780dc41a5f4b3fd64d5b83bec022ecb79d938729f2
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.4/argo-windows-amd64.exe.gz
     windows-amd64: sha256:6fd23cc98d7cee5174f4dac3092375a0b717ad49b01008802c77c6ab1da3ea03
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.5/argo-workflows-cli-checksums.txt
@@ -776,6 +787,8 @@ argo_checksums:
     linux-ppc64le: sha256:816bff071ac6d75c30653c52fcec45cddd1ea8b06ead17adcceaf0ed91e67ce5
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.5/argo-linux-s390x.gz
     linux-s390x: sha256:8909761d436bd9a1cf4dc532e8c48029e73555ed9eba0853336288cd80cc3cee
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.5/argo-linux-riscv64.gz
+    linux-riscv64: sha256:69dc786dc90591bee871bc549123fd211554a6000cfefa9dabbfb0f98544df3b
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.5/argo-windows-amd64.exe.gz
     windows-amd64: sha256:18afad1aed7a0f0606af97f8ce9848852b740817eb019ad37f3fb575e9c7a582
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.6/argo-workflows-cli-checksums.txt
@@ -792,6 +805,8 @@ argo_checksums:
     linux-ppc64le: sha256:33d37a3a894efa2a9d63a70e922322c3eb1e3a4a4035ba5f18baa46f222016fe
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.6/argo-linux-s390x.gz
     linux-s390x: sha256:85372448fd7f5608c3fa630620d584ca4b34bf51c67819d65afaef3e2e8d3800
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.6/argo-linux-riscv64.gz
+    linux-riscv64: sha256:1d16c557991b47b06e80c37302e9a69db5dc7d8b811f9ca03ffd74968e0b5471
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.6/argo-windows-amd64.exe.gz
     windows-amd64: sha256:87d7ba38bbaaefee97f06b14f82580af1ed06e5391e9041c32d3eba514d3f344
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.7/argo-workflows-cli-checksums.txt
@@ -808,6 +823,8 @@ argo_checksums:
     linux-ppc64le: sha256:c47338a038ab58532fe7d3935e67e27d792c7fec78f1e2cc38ccd7242154c8d2
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.7/argo-linux-s390x.gz
     linux-s390x: sha256:ffcd2cdd78924ad7668004e0e4f7d33b557d9dae5d53f1b6809066bf5b537394
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.7/argo-linux-riscv64.gz
+    linux-riscv64: sha256:01e5c20f15e51c43c3ae96a5267bfcbaf944bb220622a6c303400f1f5cab7858
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.7/argo-windows-amd64.exe.gz
     windows-amd64: sha256:4afd89aa202b6f0543cd63c6ca2a4c9b94ae9efb039816dd3634ed5409b8963a
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.9/argo-workflows-cli-checksums.txt
@@ -824,6 +841,8 @@ argo_checksums:
     linux-ppc64le: sha256:f8454c8094d0e6fcd65661ecedb3184aef374db14ddc250ad7ce126dace192b5
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.9/argo-linux-s390x.gz
     linux-s390x: sha256:86ad9219a439c96e1641579fc310c88c1219df46195c25916e393136a7b3b255
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.9/argo-linux-riscv64.gz
+    linux-riscv64: sha256:375389722387a6814759655ae11355ae2259baa7fe75cc84e47142c3a881b794
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.9/argo-windows-amd64.exe.gz
     windows-amd64: sha256:e95eeda08cbb16f16e03934a2b333987154f34b4d6ce0220e603e4639f364ce9
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.10/argo-workflows-cli-checksums.txt
@@ -840,6 +859,8 @@ argo_checksums:
     linux-ppc64le: sha256:54bb7da4bc61cc5dd2e9adcfe07eddf3b3adf0f7b9f46fae99259ae85f9b87ee
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.10/argo-linux-s390x.gz
     linux-s390x: sha256:352c762e24140c03a6de1c1631591564d362d70dd0d9dc1cc326d5be043d10cd
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.10/argo-linux-riscv64.gz
+    linux-riscv64: sha256:79e2f4aa2ec64c23153a29acea0bcf186db2774198f312df9b479cff1df4ab92
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.10/argo-windows-amd64.exe.gz
     windows-amd64: sha256:e513506f1f87737038514132bc5d36ed48b5f6e69bac6a4ac1442d64d6f27dc7
   # https://github.com/argoproj/argo-workflows/releases/download/v3.6.11/argo-workflows-cli-checksums.txt
@@ -856,6 +877,8 @@ argo_checksums:
     linux-ppc64le: sha256:3dd0aed1e05c5f7bf38c81f29411faf9aff8b2fd3f05ad43dad88cafaed76980
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.11/argo-linux-s390x.gz
     linux-s390x: sha256:d3e78f2afae2d1ecb1df361cf5f76f98a79b341d286f9d147ecbe75ee9fd0140
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.6.11/argo-linux-riscv64.gz
+    linux-riscv64: sha256:1023f26fc6676cafdc068a6965419732e083294723727ef4c285f5d9f16e0aa4
     # https://github.com/argoproj/argo-workflows/releases/download/v3.6.11/argo-windows-amd64.exe.gz
     windows-amd64: sha256:8c333e607d4f6387a2ea6a998e095ff5e131651572f95923374fbc09be290ecc
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.0/argo-workflows-cli-checksums.txt
@@ -872,6 +895,8 @@ argo_checksums:
     linux-ppc64le: sha256:cb727b1925011f8d247c40c4d63b3107b07633ce51c2846f8781fc6922773405
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.0/argo-linux-s390x.gz
     linux-s390x: sha256:01ef64ae37e2c6afaf4ce27791fa7f15b68afb17a822ed4381649615854a6793
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.0/argo-linux-riscv64.gz
+    linux-riscv64: sha256:220eddb15a57fc5d547e8119e6975fd6152c1a847e19eb5f86b3b9f1013697d1
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.0/argo-windows-amd64.exe.gz
     windows-amd64: sha256:1f1e73e7103f3da33c71409260f93ab76869ca61101ff7715970c26d60c3d79f
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.1/argo-workflows-cli-checksums.txt
@@ -888,6 +913,8 @@ argo_checksums:
     linux-ppc64le: sha256:12b1fb41e10e2bdbe52c84b62460f03e12dcdd9d9dcfcae1b2f5f795a88a9411
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.1/argo-linux-s390x.gz
     linux-s390x: sha256:58a351333065a3534399bf29505d426a3a759d43895e60a4fb7b125c2f9e5799
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.1/argo-linux-riscv64.gz
+    linux-riscv64: sha256:37b17d43a0cff9f3f5dac6c95d86083e40eeb7f3742e35ad30e2c8be6f45507a
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.1/argo-windows-amd64.exe.gz
     windows-amd64: sha256:66167bc6eea67c2bdb2489e5834b0e252e6b0a28a0e34e84f0aa6b7c640b6a7d
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.2/argo-workflows-cli-checksums.txt
@@ -904,6 +931,8 @@ argo_checksums:
     linux-ppc64le: sha256:4ff0d0c60d3af330d00e71014be130b48879a0c63a2727fb1c619167256adcc6
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.2/argo-linux-s390x.gz
     linux-s390x: sha256:40a5b969f028b7116e329c3f391ca2332bc21fe74c64e0c833cfd5130da51fff
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.2/argo-linux-riscv64.gz
+    linux-riscv64: sha256:107b70d1d4bf4277faba883be0aaad97ea4813910d80e8482432dbe219c6c848
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.2/argo-windows-amd64.exe.gz
     windows-amd64: sha256:9feba618dda95f4a5a465fc00483e913ecf391a8af8b6e640143313db29e7587
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.3/argo-workflows-cli-checksums.txt
@@ -920,6 +949,8 @@ argo_checksums:
     linux-ppc64le: sha256:83b8dd999953f1891a13eb05f90e84b14fc4d4f1e24a6e7591da2c0342ea05ab
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.3/argo-linux-s390x.gz
     linux-s390x: sha256:64f9f2d5857844c6563298f50c44b5e3e7cf24173a0c74877725636fc8c21ee5
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.3/argo-linux-riscv64.gz
+    linux-riscv64: sha256:05141c152de0a50c6ff6960ed4177363720a55f26e59463238b1a3cc36cac3e0
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.3/argo-windows-amd64.exe.gz
     windows-amd64: sha256:f9e5b3c189340b3bdfd541019bd72413b4063857200a3a0496c6c5cfcb97951a
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.4/argo-workflows-cli-checksums.txt
@@ -936,6 +967,8 @@ argo_checksums:
     linux-ppc64le: sha256:0fe82a48a3abad93021e6495133f783b18fde95a3495d43d5ce754f6106479ec
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.4/argo-linux-s390x.gz
     linux-s390x: sha256:53c54ede385f62167a1cd45a909e3bfa03732efbe640f8600cc101c01ab2c6fd
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.4/argo-linux-riscv64.gz
+    linux-riscv64: sha256:8590d1ac05dec483f6594b1385630e8bd7fe2e8afc708b2ad91319d49303779f
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.4/argo-windows-amd64.exe.gz
     windows-amd64: sha256:40cd5d99cda9d7f2d7288e2ff80208d128bc39add069f7d2b5d445905ca67ee4
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.6/argo-workflows-cli-checksums.txt
@@ -952,6 +985,8 @@ argo_checksums:
     linux-ppc64le: sha256:f2a4fe64d827331c1af25c75b19f310e8813ca0e7e7417f2bb1e5a099642deab
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.6/argo-linux-s390x.gz
     linux-s390x: sha256:bd960d68af458c049e860c9e62a43433117ba1dc94bed94ec0a2c5db11fe4bf1
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.6/argo-linux-riscv64.gz
+    linux-riscv64: sha256:e2bb28a3139aa670b241e72f494fc3c371ccab5ef864fc3d2bbafb6a84e1290e
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.6/argo-windows-amd64.exe.gz
     windows-amd64: sha256:39bf793d5795d870b3086af7512c1ab8c0161ad6e179ec8e0aa1bd05790d8ef6
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.7/argo-workflows-cli-checksums.txt
@@ -968,6 +1003,8 @@ argo_checksums:
     linux-ppc64le: sha256:03be7ca4335627a68f0ae9703ed67af8119396ee00128f5d87620689d5595c99
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.7/argo-linux-s390x.gz
     linux-s390x: sha256:44fa8d76f14f9cab1b9c9ba6ab9fa8267305edf65fc5514be0fe795504a8eea9
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.7/argo-linux-riscv64.gz
+    linux-riscv64: sha256:dedaffc36957e5715057a1635526d9d4a6ba4f6430e91c342aa7e9ce2cca0e17
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.7/argo-windows-amd64.exe.gz
     windows-amd64: sha256:ccf05d26e9ac9a877488b342af9880daea1842204f19881937c0512e776c229c
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.8/argo-workflows-cli-checksums.txt
@@ -984,6 +1021,8 @@ argo_checksums:
     linux-ppc64le: sha256:d9201a1a1036606ed213d8aa8f91a7752c82ac11e0a50ee8324f15ba8f9a69be
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.8/argo-linux-s390x.gz
     linux-s390x: sha256:43ea6a2388cec42f456147dec53f50432ff128a8eed454ff01988b28432330f3
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.8/argo-linux-riscv64.gz
+    linux-riscv64: sha256:506cf9874d497ee1865d03e6a162f929686a4322bb5e5f1666f8470e21429314
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.8/argo-windows-amd64.exe.gz
     windows-amd64: sha256:3f9b5dbdd4fee3b986c9add00e5b3f4dd68de915d975bf26f91779a049482c87
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.9/argo-workflows-cli-checksums.txt
@@ -1000,6 +1039,8 @@ argo_checksums:
     linux-ppc64le: sha256:1a3fe7f7afe6e387dc2998dd962b97d3b541c52436fb22d94ab5f174013d63be
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.9/argo-linux-s390x.gz
     linux-s390x: sha256:00997ee5682ab35628109c6ad5c71863fffe837fb153c932a65d48b91c5cd36d
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.9/argo-linux-riscv64.gz
+    linux-riscv64: sha256:6ec99a9228219f0c1705c8e90816b1083b314156f8c0bb5efb5c9fea59c4274f
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.9/argo-windows-amd64.exe.gz
     windows-amd64: sha256:5e658068705f14889f14ba5e562ddf0d6ff61a4a77749c4bb9ea514623536709
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.10/argo-workflows-cli-checksums.txt
@@ -1016,6 +1057,8 @@ argo_checksums:
     linux-ppc64le: sha256:a8bdf17f04c2f5c839710132d0084e40cec38eb514c023780eba6833987e3a35
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.10/argo-linux-s390x.gz
     linux-s390x: sha256:ab42e1b3b5d76dbc58071620d20e42eae528429fa768576acf31f75aa7f07312
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.10/argo-linux-riscv64.gz
+    linux-riscv64: sha256:30f18510b97415f03df75b250ae65214e679ec05155fa55fe5fd4c30327a2493
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.10/argo-windows-amd64.exe.gz
     windows-amd64: sha256:915b3d5fd4a57598409dc1a1eca7c6e7f12975967760407a81bc8f1cb55b43c5
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.11/argo-workflows-cli-checksums.txt
@@ -1032,6 +1075,8 @@ argo_checksums:
     linux-ppc64le: sha256:4bf61a1369d1f410d48599f9cc590cb63f569196314e9f48b11d2ca644ca529f
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.11/argo-linux-s390x.gz
     linux-s390x: sha256:5bb13b67d7e66af4218804d8de8d068dc58c27fd71b441520736b608b32bebff
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.11/argo-linux-riscv64.gz
+    linux-riscv64: sha256:ff218df4be7ac07758a6f4277d0dadceee0d167e28726145b34fc3ead1f9e5ac
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.11/argo-windows-amd64.exe.gz
     windows-amd64: sha256:1aa5a916b95519e4b012a75c3797ec4eacc84ca794c3c0a062ae13ec3ae2669f
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.12/argo-workflows-cli-checksums.txt
@@ -1048,6 +1093,8 @@ argo_checksums:
     linux-ppc64le: sha256:e540d7a697c1b7fa08e298b13c94cd287341ebaa4a103a3fdc9be85b7c359f5b
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.12/argo-linux-s390x.gz
     linux-s390x: sha256:f547acf7c2851518fe534f7721c5d27b5b39604def0e36f6ac1bf6bba7e75a7d
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.12/argo-linux-riscv64.gz
+    linux-riscv64: sha256:2739f5951e70b3c499f7606d5740fb85f7fd139e5b38771c90f7a8ab41b35c1b
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.12/argo-windows-amd64.exe.gz
     windows-amd64: sha256:4896bc307c1a078f8be65b0102c35fbea0378fa7d62afe559f855e7bfa852a98
   # https://github.com/argoproj/argo-workflows/releases/download/v3.7.13/argo-workflows-cli-checksums.txt
@@ -1064,6 +1111,8 @@ argo_checksums:
     linux-ppc64le: sha256:12f879914ccae4612ec4d31090eab55b7d96354442d25c2e1bd520ef09c06484
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.13/argo-linux-s390x.gz
     linux-s390x: sha256:f48665237cf6b91685739a4b1ed3fe330b505eb7aa50260d9bc2db64b4e035db
+    # https://github.com/argoproj/argo-workflows/releases/download/v3.7.13/argo-linux-riscv64.gz
+    linux-riscv64: sha256:30ec03e7a798393a6eb2049147f8b2eeccc273701bd2d88cd7daa6c52fb34838
     # https://github.com/argoproj/argo-workflows/releases/download/v3.7.13/argo-windows-amd64.exe.gz
     windows-amd64: sha256:67f89fa5676b05c6ce4464d3320fa698fc9920cd4cd43165b80dae2fa3bffd59
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.0/argo-workflows-cli-checksums.txt
@@ -1080,6 +1129,8 @@ argo_checksums:
     linux-ppc64le: sha256:7a7a10cbb0be9b0255309bf33536920db95500077968ddb516e9c22eaa15c541
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.0/argo-linux-s390x.gz
     linux-s390x: sha256:46099ebfd41253c41711632e2a47679060f5cdfb9da222ef7bbd9b8f0d053c78
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.0/argo-linux-riscv64.gz
+    linux-riscv64: sha256:54ce1e27ea62f7474efacf622024890b0fd7624077a2257c8d5a027e0f77b21b
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.0/argo-windows-amd64.exe.gz
     windows-amd64: sha256:9eb0d71b1b38438a80dab961da032a4e2fd737cf57d2f3073ecf211c2b29f86a
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.1/argo-workflows-cli-checksums.txt
@@ -1096,6 +1147,8 @@ argo_checksums:
     linux-ppc64le: sha256:5e521ada4bc5587931a2112ea3e700d875e9fb75714e9986fc8fd24dd49b3de6
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.1/argo-linux-s390x.gz
     linux-s390x: sha256:59297abbab31a3fdabef931978bbe61cd9b3c124db31741e367af6bfbd3ec313
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.1/argo-linux-riscv64.gz
+    linux-riscv64: sha256:335e3f14ebffe9930c3c87e05ebdf237f9fbe88e1fbc2e2618fc49d6d2181c37
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.1/argo-windows-amd64.exe.gz
     windows-amd64: sha256:24e1ecf45743c1fabf31efaa18c94aa664f0d4aa0323265514b2ebbc7e7a731e
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.2/argo-workflows-cli-checksums.txt
@@ -1112,6 +1165,8 @@ argo_checksums:
     linux-ppc64le: sha256:e507e0cd09be8a877a61adef2cd20e692ecd947b291dd4e9d994aa0c5c7fdcf4
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.2/argo-linux-s390x.gz
     linux-s390x: sha256:106b9eb641b3d7e371dd06c9d005a2ac14beae6641f1efbb676e9c2e9d22aa78
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.2/argo-linux-riscv64.gz
+    linux-riscv64: sha256:8192cc96c8184cf9462ae5d70a03f7d227f53d23f3f956ad5d50af16d2999781
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.2/argo-windows-amd64.exe.gz
     windows-amd64: sha256:28d308a7b3ef8e694cb838d7ee423671abf4382d8c728e15728750f134128273
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.3/argo-workflows-cli-checksums.txt
@@ -1128,6 +1183,8 @@ argo_checksums:
     linux-ppc64le: sha256:d1c1a01e619a148eb06a7559e5a916d8b42e8095b44c4388a0f460f0141e5cd4
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.3/argo-linux-s390x.gz
     linux-s390x: sha256:e3006aef38ebe2f7431446d47ab9168539d57050a7467e137049edb68131fa86
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.3/argo-linux-riscv64.gz
+    linux-riscv64: sha256:158e734a125571feb903301da29b31fb80a5f067f2bf488e14ba5f402d5c166b
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.3/argo-windows-amd64.exe.gz
     windows-amd64: sha256:a6b509924e3ed7ba82b44c3694e38b319d635eb3f5d0007887a32e50e53d8d8d
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.4/argo-workflows-cli-checksums.txt
@@ -1144,6 +1201,8 @@ argo_checksums:
     linux-ppc64le: sha256:89f94998cd7cc20b9db006d4a5d7c780bc80a713851d2f6f9614fa16572b9c30
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.4/argo-linux-s390x.gz
     linux-s390x: sha256:59a7a6d1e14684c4f6e880e3998b235fcaf979537e31884782e947c7877f0b73
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.4/argo-linux-riscv64.gz
+    linux-riscv64: sha256:f88aadd837790a0798d24ff2420015509677bcf916b7c3d8ed663b6254ff88f4
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.4/argo-windows-amd64.exe.gz
     windows-amd64: sha256:f6d410d58f3a10050f62a8780de2a9a89cccd2cdd50df5e7f102e555d50eaef2
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.5/argo-workflows-cli-checksums.txt
@@ -1160,6 +1219,8 @@ argo_checksums:
     linux-ppc64le: sha256:3737f3cdcc643f44e5123b1d0a091bc473f31ccc009ba0250be602607700c4a0
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.5/argo-linux-s390x.gz
     linux-s390x: sha256:df5412370c0ccf57563f9c904dfd8012a179c5eee7324c813014042df9c89f80
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.5/argo-linux-riscv64.gz
+    linux-riscv64: sha256:85dfc0eea2d64c351ed55e2037c0042c2e552f43a7bcb39e7bde42a4e5730545
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.5/argo-windows-amd64.exe.gz
     windows-amd64: sha256:3d44201192e2e02c341cd8325b9a4f3e49f99e605ca618ecbf1bcb56f872bc05
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.6/argo-workflows-cli-checksums.txt
@@ -1176,6 +1237,8 @@ argo_checksums:
     linux-ppc64le: sha256:a76ed59a18c7d87c2e719e82dcda705f694bfa5dc26471e862b5a65e01d2a258
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.6/argo-linux-s390x.gz
     linux-s390x: sha256:a1fc12b79bccc1021ea44a65e1919f84deb0e5e1a4e97298938f19613ebe86eb
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.6/argo-linux-riscv64.gz
+    linux-riscv64: sha256:c2b218166914daa9e9bfe282fd64c2681f4548ec8c29f476e133fa3af6f9911b
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.6/argo-windows-amd64.exe.gz
     windows-amd64: sha256:928113c1fb0949b3aa059fe733a73f263eee54b725bb64b6ca6ee849e678c481
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.7/argo-workflows-cli-checksums.txt
@@ -1192,6 +1255,8 @@ argo_checksums:
     linux-ppc64le: sha256:2609d4414407f0262ec4968fa0a7a6c9f26fefaa74c7e293a809491232492165
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.7/argo-linux-s390x.gz
     linux-s390x: sha256:13ea2c2a4555246a8ad95eaa0127f70fd7adbc32e98f2cde6905550b96f196fb
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.7/argo-linux-riscv64.gz
+    linux-riscv64: sha256:cd3e7f58c78f626586259f435347cefcc1836a715233de090571fe1badfb9039
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.7/argo-windows-amd64.exe.gz
     windows-amd64: sha256:8515987a729c07b3cb39231909428ed1dfed5e5e03c0903260442ca27cdc2267
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.8/argo-workflows-cli-checksums.txt
@@ -1208,6 +1273,8 @@ argo_checksums:
     linux-ppc64le: sha256:e672a21069d38645313baa39eaa9e48efe54d90aef35dc3c61a3489a2905e724
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.8/argo-linux-s390x.gz
     linux-s390x: sha256:c4654761a2f2404da79bd3628aa6f0af8bde0d1730bb38976c140c91a14c3f4a
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.8/argo-linux-riscv64.gz
+    linux-riscv64: sha256:982bbf1e03226929214b6e8a34c2d4711082a335b35a323550e791571bcf7485
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.8/argo-windows-amd64.exe.gz
     windows-amd64: sha256:be2d25a4265c0fb9c7b9e821ed63db9533fb2fd007db094decc65c6d754cecfa
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.9/argo-workflows-cli-checksums.txt
@@ -1224,6 +1291,8 @@ argo_checksums:
     linux-ppc64le: sha256:960451a31a00a69d25c35c1ab21cdee3baf7ffe7ec3f5f63fa56a1b0624238ee
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.9/argo-linux-s390x.gz
     linux-s390x: sha256:9dcc04de56e1b0b4786ffb58faeb8248063b6c8ad78da5eab158271659c6cc84
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.9/argo-linux-riscv64.gz
+    linux-riscv64: sha256:0d1e955da38abe46c8cdf473cf3206bc78cffd51686be9009e6c8e6f7325c566
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.9/argo-windows-amd64.exe.gz
     windows-amd64: sha256:b2959ec9f63f4d22264e883a9fec7ba0ef0be55a8a1364f2bdd2618a9ef31e0f
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.10/argo-workflows-cli-checksums.txt
@@ -1240,6 +1309,8 @@ argo_checksums:
     linux-ppc64le: sha256:28927136f1d2a77f78eb331907b1d7c9048d54e2fcc7cde53e72da97c186b547
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.10/argo-linux-s390x.gz
     linux-s390x: sha256:602b782121ebd82f63a354a78d1751d033e66f8d376f22b77a91bfc5061afb30
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.10/argo-linux-riscv64.gz
+    linux-riscv64: sha256:f7615fbf104c359b64916702d73c6f6e36546abe9d38815d2084604c28579bb0
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.10/argo-windows-amd64.exe.gz
     windows-amd64: sha256:6afcec22a1ecd190ef739f7653cec4b71a8a692746118787665f969867856633
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.11/argo-workflows-cli-checksums.txt
@@ -1256,6 +1327,8 @@ argo_checksums:
     linux-ppc64le: sha256:6132d24488e3798ee09e10c630400efad0ee7542ae4dab59666351238357de44
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.11/argo-linux-s390x.gz
     linux-s390x: sha256:9bdca21ee720abd517c06a435595ede1ff1f40f1611e12bc953b67de5a1d0aa6
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.11/argo-linux-riscv64.gz
+    linux-riscv64: sha256:274948a4566789bfd09757680f5f7761fd6f616f2ddb25a3a5b03dc084e04ea7
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.11/argo-windows-amd64.exe.gz
     windows-amd64: sha256:94ce99dbb0e9e6607f983dac186412acdee53d3e2286d9fe0c75796f6206bfe8
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.12/argo-workflows-cli-checksums.txt
@@ -1272,6 +1345,8 @@ argo_checksums:
     linux-ppc64le: sha256:7a6e69aa4a9ccb7ad7c28fc2665c412d613bc6b82d207383c750ba8805a4a4d8
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.12/argo-linux-s390x.gz
     linux-s390x: sha256:0621ebf73c3f0ece4d4b19c0671546e9eb8d42af38b0eff4c08dfe0586628456
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.12/argo-linux-riscv64.gz
+    linux-riscv64: sha256:5c4f36d5199704750f1cb0996ed1a1aa2fbfa48a662a51ed7ac030aba25ca9b7
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.12/argo-windows-amd64.exe.gz
     windows-amd64: sha256:3ad961701c38a8827fd42a2a92c1471e635ed38c1b399130bd453f9c662b8a4f
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.13/argo-workflows-cli-checksums.txt
@@ -1288,6 +1363,8 @@ argo_checksums:
     linux-ppc64le: sha256:55b22ba9b15edd99e69929c2233fa649ab50d58cb4c98413c42c8ff7305c2848
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.13/argo-linux-s390x.gz
     linux-s390x: sha256:a1ab5a1dcb12db9834a79fb6ee60dd818ec16be9bbb505b40da27e7f5081437d
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.13/argo-linux-riscv64.gz
+    linux-riscv64: sha256:0404660dbf4ee12288fd55fd5f918e288619625170d31ef7e6a5843a11fd85ab
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.13/argo-windows-amd64.exe.gz
     windows-amd64: sha256:2f363c9769b12fc6807a8dc18d3b873f83121c0227b630f3067f070994a64aa2
   # https://github.com/argoproj/argo-workflows/releases/download/v4.0.15/argo-workflows-cli-checksums.txt
@@ -1304,6 +1381,8 @@ argo_checksums:
     linux-ppc64le: sha256:0b6099598c35b21e8bfd0618e66bbd4fcaf3719f63b5424102a8d7c8db625cb3
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.15/argo-linux-s390x.gz
     linux-s390x: sha256:b28ebfba0bded8573498987355d9422888e8f5f2eaa7ea9ac5b22c70ae2a8d44
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.0.15/argo-linux-riscv64.gz
+    linux-riscv64: sha256:d4ff3447acbf477ab88d761d2537c57783bac9aa5ec436222e7e182d1524f309
     # https://github.com/argoproj/argo-workflows/releases/download/v4.0.15/argo-windows-amd64.exe.gz
     windows-amd64: sha256:26e78d778c72f7eccb615ab0561040abeb3410e2aeb17ecd542cdedadeabe3f9
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.0/argo-workflows-cli-checksums.txt
@@ -1320,6 +1399,8 @@ argo_checksums:
     linux-ppc64le: sha256:8b20bbf77e0245e1d5e5baa0457385d99bbed5502c19b0edac3b156d837fe640
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.0/argo-linux-s390x.gz
     linux-s390x: sha256:7725c7068a636399b3f5baa25c7ae03c39660917fef16fef707ea031b00b512b
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.0/argo-linux-riscv64.gz
+    linux-riscv64: sha256:3aa220f2a02efee68234b13fa33aa6791ff0470b3213a7a6b705d23d14f20fc3
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.0/argo-windows-amd64.exe.gz
     windows-amd64: sha256:c3621d96ef3d2b72dfb03bdbc1ce8b2589e601b1cc24d0091d2a4814f1c4936a
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.1/argo-workflows-cli-checksums.txt
@@ -1336,6 +1417,8 @@ argo_checksums:
     linux-ppc64le: sha256:26649395cdef1aac3ff6fef51074b723d8649f68b69817a866246e800ee41979
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.1/argo-linux-s390x.gz
     linux-s390x: sha256:40a81165cbab0c486edbaec8dcb29036c6005630af937f1bb50321f64ad1eb93
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.1/argo-linux-riscv64.gz
+    linux-riscv64: sha256:b1cc315b2870b70ef4fe10b6048162e114608297c6fc0887fdbe6021b7edbd11
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.1/argo-windows-amd64.exe.gz
     windows-amd64: sha256:b347ba5167c76dace2d405b06503d3661fc48222c4c6e86684985c7bf02c4eb9
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.2/argo-workflows-cli-checksums.txt
@@ -1352,6 +1435,8 @@ argo_checksums:
     linux-ppc64le: sha256:ddfdaf12dcf98cc43e6c8b02a14dd6ec3bce48aca86b5364fea9bed390694cf8
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.2/argo-linux-s390x.gz
     linux-s390x: sha256:11085935070fbad70584ad9eeec01e106921787aa4f710748f6669dca17416dc
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.2/argo-linux-riscv64.gz
+    linux-riscv64: sha256:fe3004c28073f168a48e01bc5f33609f99fa85710170a9265d9cdd915c86bee9
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.2/argo-windows-amd64.exe.gz
     windows-amd64: sha256:0e9d2a9827576c5ae4d03b1aab20e9cc62918c37d865f1c301f3fda0f412cd7a
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.3/argo-workflows-cli-checksums.txt
@@ -1368,6 +1453,8 @@ argo_checksums:
     linux-ppc64le: sha256:bab11064e6b3bcf3ece4c0c52aa1be731f594b6987ab75b32563c2b6ad5bef69
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.3/argo-linux-s390x.gz
     linux-s390x: sha256:5aa7a655676f39b8c40abdcefaea3d657fd7d00ccfc3e61930a32da81e7f7a57
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.3/argo-linux-riscv64.gz
+    linux-riscv64: sha256:20cd5fb351cc37719412b6233c847b63105c39b08c4bed57f5857018676c9ced
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.3/argo-windows-amd64.exe.gz
     windows-amd64: sha256:5443ca6304a552db4e75d359576eb759204091e2ebd05368b3f6f172b331fef3
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.4/argo-workflows-cli-checksums.txt
@@ -1384,6 +1471,8 @@ argo_checksums:
     linux-ppc64le: sha256:8575a78f37991434dd18312481d8b8c73529aa9ab9486e0720f11bc77fd5c18b
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.4/argo-linux-s390x.gz
     linux-s390x: sha256:edb96e71bf48f68ba5cbfe653cbdbb367f186a70842ebde5dbbb65c2a672ec03
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.4/argo-linux-riscv64.gz
+    linux-riscv64: sha256:d69bd19d10b0a70f03a5eca73c9bb7d1e44e424d78afd208b06bf9f62816e748
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.4/argo-windows-amd64.exe.gz
     windows-amd64: sha256:b8fda6ddb9754a81a87404e0a880eb5acbc15142f0838818ac1a8001bb13f7f4
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.5/argo-workflows-cli-checksums.txt
@@ -1400,6 +1489,8 @@ argo_checksums:
     linux-ppc64le: sha256:a63fcb012900cf9184beeb06aabcf126ca10e8721385fcf78fb6ab92b2a80dfa
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.5/argo-linux-s390x.gz
     linux-s390x: sha256:e2b87bf34bf399dbe7679616774eda800d379caa11d777dc8f50388d79fefead
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.5/argo-linux-riscv64.gz
+    linux-riscv64: sha256:ec3d245af6e3e498f0ea1754e053593857dc127131b366c093e14cd27483c401
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.5/argo-windows-amd64.exe.gz
     windows-amd64: sha256:c48cb200502615dd67ea0e154e45e933cdd64a3948394e03b6d15bc8580eb278
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.6/argo-workflows-cli-checksums.txt
@@ -1416,6 +1507,8 @@ argo_checksums:
     linux-ppc64le: sha256:90fa12d0234de0d62f1b64f4a8fe866a427b5cb9eb283353e634723864b323a9
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.6/argo-linux-s390x.gz
     linux-s390x: sha256:70452f357b2e659004123b36ef5149c3cf5951eb4bc5957002c33b892ccf90f1
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.6/argo-linux-riscv64.gz
+    linux-riscv64: sha256:ef39a6afcd3c9d9d7901b35b4ac2c9dfa9c7686eac634da331309093893f41f3
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.6/argo-windows-amd64.exe.gz
     windows-amd64: sha256:7992cd5efe89622f9b466232019863d3b5be8b939866aeadb52c8dbdefa21bdf
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-workflows-cli-checksums.txt
@@ -1432,6 +1525,8 @@ argo_checksums:
     linux-ppc64le: sha256:fcaf8e752b055130bafbab504dde9fae98a8aa15ca823b0e18d61a200ea96027
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-linux-s390x.gz
     linux-s390x: sha256:8b792200a116c91d6b661cf5684a07e65c59650318cf6ae72ab6954d3eadff34
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-linux-riscv64.gz
+    linux-riscv64: sha256:381d7ec9b5cae572eb21b929bc9981ab2ba47eec939464f3f9db4147c5487997
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-windows-amd64.exe.gz
     windows-amd64: sha256:a1efa78043848b232f43960efb0e24cb816696e08bd58b2989c0480e01bf9d59
   # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-workflows-cli-checksums.txt
@@ -1448,5 +1543,7 @@ argo_checksums:
     linux-ppc64le: sha256:e091126e4d238eaddba1e34c43c12fcc8909d37eab07d65c5b66efaffaa47b05
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-linux-s390x.gz
     linux-s390x: sha256:89cfdb596ca825b0b43e4266e22fcb6722720324c6037efdd3cab1b84e4c9057
+    # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-linux-riscv64.gz
+    linux-riscv64: sha256:6772f0309011cb5bfd01e83447f002e86f220daa205e1f7fff4de2b008d14a2f
     # https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-windows-amd64.exe.gz
     windows-amd64: sha256:1efdbf9be1eb546da79606c47aeb7e5a44d2a3e904d35db9fb6df40de045aeca
