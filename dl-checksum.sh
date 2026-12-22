@@ -29,6 +29,21 @@ dl()
     printf "    %s: sha256:%s\n" "$platform" "$sum"
 }
 
+# like dl, but skip platforms that this release does not publish
+dl_opt()
+{
+    local lsums=$1
+    local ver=$2
+    local os=$3
+    local arch=$4
+    local suffix=${5:-gz}
+    local exe="argo-${os}-${arch}.${suffix}"
+    if awk -v e="$exe" '$2 == e || $2 == "*" e {f=1} END {exit !f}' "$lsums"
+    then
+        dl "$@"
+    fi
+}
+
 dlver () {
     local ver=$1
     local lsums="${DIR}/argo-workflows-${ver}-cli-checksums.txt"
@@ -42,6 +57,7 @@ dlver () {
     dl "$lsums" "$ver" linux arm64
     dl "$lsums" "$ver" linux ppc64le
     dl "$lsums" "$ver" linux s390x
+    dl_opt "$lsums" "$ver" linux riscv64
     dl "$lsums" "$ver" windows amd64 exe.gz
 }
 
